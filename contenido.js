@@ -27,6 +27,8 @@ window.CONTENIDO = {
     tagline: "Profesores de inglés · PUCV",
     anioCopyright: "2026",
     ctaNavTexto: "Contacto", // botón del menú superior (lleva a la sección de contacto)
+    // Foto de fondo de la banda morada del final de las páginas (vacío "" = solo color lavanda).
+    fotoBanda: "fotos/lirios.jpg",
 
     // Datos de contacto (se usan en la página de Profesores)
     correo: "contacto@profesoreslilium.cl",

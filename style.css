@@ -260,7 +260,19 @@ h1, h2, h3{ font-weight: 400; line-height: 1.15; margin: 0; }
 .tarjeta p{ margin: 0; color: var(--tinta-suave); }
 
 /* Banda final */
-.cta-banda{ background: var(--pizarron); color: #fff; text-align: center; padding: 84px 0; }
+.cta-banda{
+  position: relative;
+  isolation: isolate;
+  background-color: var(--pizarron);
+  background-image: var(--foto, none);
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 84px 0;
+}
+/* Si la banda tiene foto, se oscurece con lavanda para que el texto se lea */
+.cta-banda.con-foto::before{ content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(58, 40, 78, .66); }
 .cta-banda h2{ font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 12px; }
 .cta-banda p{ margin: 0 auto 30px; max-width: 52ch; color: rgba(255,255,255,.9); }
 
