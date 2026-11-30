@@ -11,79 +11,77 @@
 
 <header class="encabezado">
   <nav class="nav contenedor">
+    <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+    <ul class="nav-links" data-nav></ul>
     <a href="index.html" class="marca">
-      <div class="logo-hueco" aria-hidden="true">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M24 44 L24 28"/>
-          <path d="M24 38 C20 38 17 35 16 32"/>
-          <path d="M24 28 C24 20 20 12 24 4 C28 12 24 20 24 28 Z"/>
-          <path d="M24 28 C30 22 38 18 44 20 C38 24 30 26 24 28 Z"/>
-          <path d="M24 28 C18 22 10 18 4 20 C10 24 18 26 24 28 Z"/>
-          <path d="M24 28 C29 21 34 13 32 6 C27 11 25 20 24 28 Z"/>
-          <path d="M24 28 C19 21 14 13 16 6 C21 11 23 20 24 28 Z"/>
-          <circle cx="24" cy="27" r="1.6" fill="currentColor" stroke="none"/>
-        </svg>
-      </div>
+      <div class="logo" data-logo aria-hidden="true"></div>
       <div class="marca-nombre">
         <span data-bind="sitio.nombre"></span>
         <span data-bind="sitio.tagline"></span>
       </div>
     </a>
-    <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
-    <ul class="nav-links" data-nav></ul>
+    <a class="boton boton-primario boton-chico nav-cta" href="profesores.html#contacto" data-bind="sitio.ctaNavTexto"></a>
   </nav>
 </header>
 
 <main>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="contenedor hero-grid">
-      <div>
+  <!-- PORTADA -->
+  <section class="hero" data-foto="inicio.fotoHero">
+    <div class="contenedor">
+      <div class="hero-contenido">
         <h1 data-bind-html="inicio.heroTituloHtml"></h1>
         <p class="lead" data-bind="inicio.heroLead"></p>
         <div class="hero-acciones">
-          <a href="horarios.html" class="boton boton-primario">Ver horarios y precios</a>
-          <a href="profesores.html" class="boton boton-secundario">Conocer a los profesores</a>
+          <a href="profesores.html#contacto" class="boton boton-primario">Escríbenos</a>
+          <a href="horarios.html" class="boton boton-claro">Ver horarios y precios</a>
         </div>
       </div>
-
-      <div class="prueba" id="prueba-lista" aria-hidden="true"></div>
     </div>
   </section>
 
   <!-- QUIÉNES SOMOS -->
-  <section class="seccion papel-lineas">
+  <section class="seccion">
     <div class="contenedor">
-      <div class="seccion-cabecera reveal">
+      <div class="cabecera reveal">
         <h2 data-bind="inicio.quienesSomosTitulo"></h2>
       </div>
       <div class="dos-columnas reveal">
-        <div class="parrafo-grande editar">
+        <div class="texto-grande">
           <p data-bind="inicio.quienesSomosParrafo1"></p>
           <p data-bind="inicio.quienesSomosParrafo2"></p>
         </div>
-        <div class="parrafo-grande editar">
-          <p><em data-bind="inicio.historiaTexto"></em></p>
+        <div class="texto-grande historia">
+          <p data-bind="inicio.historiaTexto"></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- VISIÓN Y MISIÓN -->
+  <!-- CÓMO FUNCIONA -->
+  <section class="seccion seccion-suave">
+    <div class="contenedor">
+      <div class="cabecera reveal">
+        <h2 data-bind="inicio.pasosTitulo"></h2>
+      </div>
+      <div class="pasos reveal" id="pasos-lista"></div>
+    </div>
+  </section>
+
+  <!-- MISIÓN Y VISIÓN -->
   <section class="seccion">
     <div class="contenedor">
-      <div class="seccion-cabecera reveal">
+      <div class="cabecera reveal">
         <h2>Visión y misión</h2>
       </div>
       <div class="dos-columnas reveal">
-        <div class="tarjeta editar">
-          <span class="marca-tab">Misión</span>
+        <div class="tarjeta">
+          <span class="etiqueta">Misión</span>
           <h3 data-bind="inicio.mision.titulo"></h3>
           <p data-bind="inicio.mision.texto"></p>
         </div>
-        <div class="tarjeta editar">
-          <span class="marca-tab">Visión</span>
+        <div class="tarjeta">
+          <span class="etiqueta">Visión</span>
           <h3 data-bind="inicio.vision.titulo"></h3>
           <p data-bind="inicio.vision.texto"></p>
         </div>
@@ -91,18 +89,12 @@
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="seccion" style="padding-top:0;">
-    <div class="contenedor">
-      <div class="cta-final reveal">
-        <div>
-          <h2 data-bind="inicio.ctaTitulo"></h2>
-          <p data-bind="inicio.ctaTexto"></p>
-        </div>
-        <div class="hero-acciones">
-          <a href="horarios.html" class="boton boton-primario">Ver horarios y precios</a>
-        </div>
-      </div>
+  <!-- BANDA FINAL -->
+  <section class="cta-banda">
+    <div class="contenedor reveal">
+      <h2 data-bind="inicio.ctaTitulo"></h2>
+      <p data-bind="inicio.ctaTexto"></p>
+      <a href="horarios.html" class="boton boton-claro">Ver horarios y precios</a>
     </div>
   </section>
 

@@ -11,83 +11,69 @@
 
 <header class="encabezado">
   <nav class="nav contenedor">
+    <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+    <ul class="nav-links" data-nav></ul>
     <a href="index.html" class="marca">
-      <div class="logo-hueco" aria-hidden="true">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M24 44 L24 28"/>
-          <path d="M24 38 C20 38 17 35 16 32"/>
-          <path d="M24 28 C24 20 20 12 24 4 C28 12 24 20 24 28 Z"/>
-          <path d="M24 28 C30 22 38 18 44 20 C38 24 30 26 24 28 Z"/>
-          <path d="M24 28 C18 22 10 18 4 20 C10 24 18 26 24 28 Z"/>
-          <path d="M24 28 C29 21 34 13 32 6 C27 11 25 20 24 28 Z"/>
-          <path d="M24 28 C19 21 14 13 16 6 C21 11 23 20 24 28 Z"/>
-          <circle cx="24" cy="27" r="1.6" fill="currentColor" stroke="none"/>
-        </svg>
-      </div>
+      <div class="logo" data-logo aria-hidden="true"></div>
       <div class="marca-nombre">
         <span data-bind="sitio.nombre"></span>
         <span data-bind="sitio.tagline"></span>
       </div>
     </a>
-    <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
-    <ul class="nav-links" data-nav></ul>
+    <a class="boton boton-primario boton-chico nav-cta" href="profesores.html#contacto" data-bind="sitio.ctaNavTexto"></a>
   </nav>
 </header>
 
 <main>
 
-  <section class="hero" style="padding: 60px 0 72px;">
+  <section class="hero hero-corto" data-foto="horarios.fotoHero">
     <div class="contenedor">
-      <h1 style="max-width: 20ch;" data-bind-html="horarios.heroTituloHtml"></h1>
-      <p class="lead" data-bind="horarios.heroLead"></p>
+      <div class="hero-contenido">
+        <h1 data-bind-html="horarios.heroTituloHtml"></h1>
+        <p class="lead" data-bind="horarios.heroLead"></p>
+      </div>
     </div>
   </section>
 
   <!-- HORARIOS -->
-  <section class="seccion papel-lineas">
+  <section class="seccion">
     <div class="contenedor">
-      <div class="seccion-cabecera reveal">
+      <div class="cabecera reveal">
         <h2 data-bind="horarios.horarioIntroTitulo"></h2>
         <p data-bind="horarios.horarioIntroTexto"></p>
       </div>
 
-      <div class="reveal editar" style="overflow-x:auto; border:1px solid var(--papel-linea); border-radius: 10px; background: var(--papel);">
-        <table style="width:100%; border-collapse: collapse; min-width: 360px;">
+      <div class="tabla-caja reveal">
+        <table class="tabla">
           <thead>
-            <tr style="background:#F3EAF1;">
-              <th style="text-align:left; padding:14px 18px; font-family: var(--fuente-nota); font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--tinta-suave);">Día</th>
-              <th style="text-align:left; padding:14px 18px; font-family: var(--fuente-nota); font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--tinta-suave);">Horario</th>
-            </tr>
+            <tr><th>Día</th><th>Horario</th></tr>
           </thead>
           <tbody id="tabla-horarios-cuerpo"></tbody>
         </table>
       </div>
-      <p style="margin-top:14px; font-size:0.85rem; color:var(--tinta-suave);" data-bind="horarios.horarioNota"></p>
+      <p class="nota" data-bind="horarios.horarioNota"></p>
     </div>
   </section>
 
   <!-- PRECIOS -->
-  <section class="seccion" style="padding-top:0;">
+  <section class="seccion seccion-suave">
     <div class="contenedor">
-      <div class="seccion-cabecera reveal">
+      <div class="cabecera reveal">
         <h2 data-bind="horarios.precioIntroTitulo"></h2>
         <p data-bind="horarios.precioIntroTexto"></p>
       </div>
 
-      <div class="dos-columnas reveal" id="packs-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));"></div>
-      <p style="margin-top:22px; font-size:0.92rem; color:var(--tinta-suave);" data-bind="horarios.packsNota"></p>
+      <div class="packs reveal" id="packs-grid"></div>
+      <p class="nota" data-bind="horarios.packsNota"></p>
     </div>
   </section>
 
-  <section class="seccion" style="padding-top:0;">
-    <div class="contenedor">
-      <div class="cta-final reveal">
-        <div>
-          <h2 data-bind="horarios.ctaTitulo"></h2>
-          <p data-bind="horarios.ctaTexto"></p>
-        </div>
-        <a href="profesores.html#contacto" class="boton boton-primario">Ir a contacto</a>
-      </div>
+  <!-- BANDA FINAL -->
+  <section class="cta-banda">
+    <div class="contenedor reveal">
+      <h2 data-bind="horarios.ctaTitulo"></h2>
+      <p data-bind="horarios.ctaTexto"></p>
+      <a href="profesores.html#contacto" class="boton boton-claro">Ir a contacto</a>
     </div>
   </section>
 

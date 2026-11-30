@@ -11,6 +11,9 @@
    que toma estos datos y los dibuja automáticamente en la
    página. Guarden el archivo y refresquen el navegador para
    ver los cambios.
+
+   FOTOS: cada página tiene un campo "fotoHero" (foto de portada).
+   Las fotos de los profesores van en el campo "foto" de cada uno.
    ============================================================ */
 
 window.CONTENIDO = {
@@ -23,6 +26,7 @@ window.CONTENIDO = {
     nombre: "Profesores_at.lilium",
     tagline: "Profesores de inglés · PUCV",
     anioCopyright: "2026",
+    ctaNavTexto: "Contacto", // botón del menú superior (lleva a la sección de contacto)
 
     // Datos de contacto (se usan en la página de Profesores)
     correo: "contacto@profesoreslilium.cl",
@@ -38,24 +42,28 @@ window.CONTENIDO = {
   navegacion: [
     { texto: "Inicio", href: "index.html" },
     { texto: "Horarios y precios", href: "horarios.html" },
-    { texto: "Profesores y contacto", href: "profesores.html" },
+    { texto: "Profesores", href: "profesores.html" },
   ],
 
   // ------------------------------------------------------------
   // PÁGINA DE INICIO (index.html)
   // ------------------------------------------------------------
   inicio: {
+    // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
+    // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
+    fotoHero: "",
+
     // heroTituloHtml puede llevar la etiqueta <span class="correccion">...</span>
     // para subrayar una palabra en rojo, como en el resto del sitio.
     heroTituloHtml: 'Enseñamos inglés y lo <span class="correccion">corregimos</span> con cariño.',
     heroLead: "Somos una organización de profesores de inglés dedicada a las clases particulares: acompañamos a cada estudiante paso a paso, con seguimiento real y correcciones que suman, no que intimidan.",
 
-    // Tarjeta "prueba corregida" decorativa del hero (4 líneas)
-    pruebaItems: [
-      { etiqueta: "Puntualidad", valor: "Clases a la hora acordada" },
-      { etiqueta: "Seguimiento", valor: "Avance por estudiante" },
-      { etiqueta: "Metodología", valor: "Enfocada en hablar" },
-      { etiqueta: "Corrección", valor: "Con contexto" },
+    // Sección "Cómo funciona": agreguen o quiten bloques { ... } para cambiar los pasos.
+    pasosTitulo: "Cómo funciona",
+    pasos: [
+      { titulo: "Escríbenos", texto: "Contáctanos por Instagram o correo y cuéntanos tu nivel y qué quieres lograr." },
+      { titulo: "Agendamos", texto: "Elegimos juntos el profesor, el horario y el pack de horas que mejor te acomode." },
+      { titulo: "Empiezas a aprender", texto: "Parte con un diagnóstico inicial y un plan de clases pensado para tu avance." },
     ],
 
     quienesSomosTitulo: "Una organización pensada para las clases particulares",
@@ -80,6 +88,10 @@ window.CONTENIDO = {
   // PÁGINA DE HORARIOS Y PRECIOS (horarios.html)
   // ------------------------------------------------------------
   horarios: {
+    // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
+    // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
+    fotoHero: "",
+
     heroTituloHtml: 'Horarios disponibles y <span class="correccion">packs</span> de clases',
     heroLead: "Elige el horario que más te acomode y el pack de clases que se ajuste a tu ritmo de aprendizaje.",
 
@@ -121,6 +133,10 @@ window.CONTENIDO = {
   // PÁGINA DE PROFESORES Y CONTACTO (profesores.html)
   // ------------------------------------------------------------
   profesores: {
+    // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
+    // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
+    fotoHero: "",
+
     heroTituloHtml: 'Los profesores detrás de cada <span class="correccion">clase</span>',
     heroLead: "Cinco profesores forman hoy la organización. Cada uno con su propia especialidad, pero con el mismo compromiso con el avance del estudiante.",
 
