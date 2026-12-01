@@ -28,7 +28,7 @@ window.CONTENIDO = {
     anioCopyright: "2026",
     ctaNavTexto: "Contacto", // botón del menú superior (lleva a la sección de contacto)
     // Foto de fondo de la banda morada del final de las páginas (vacío "" = solo color lavanda).
-    fotoBanda: "fotos/lirios.jpg",
+    fotoBanda: "fotos/lilium.jpg",
 
     // Datos de contacto (se usan en la página de Profesores)
     correo: "contacto@profesoreslilium.cl",
@@ -53,7 +53,7 @@ window.CONTENIDO = {
   inicio: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "",
+    fotoHero: "fotos/bosque.jpg",
 
     // heroTituloHtml puede llevar la etiqueta <span class="correccion">...</span>
     // para subrayar una palabra en rojo, como en el resto del sitio.
