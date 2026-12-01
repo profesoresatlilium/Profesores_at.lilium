@@ -159,5 +159,9 @@ window.CONTENIDO = {
 
     contactoTitulo: "Contacto",
     contactoTexto: "Escríbenos por el medio que prefieras y te respondemos a la brevedad.",
+
+    // Banda con foto del final de la página (igual que en Inicio y Horarios)
+    ctaTitulo: "¿Listo para agendar tu primera clase?",
+    ctaTexto: "Revisa los horarios disponibles y los packs de clases antes de decidir.",
   },
 };
