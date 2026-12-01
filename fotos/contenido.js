@@ -92,7 +92,7 @@ window.CONTENIDO = {
   horarios: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "",
+    fotoHero: "fotos/bosque2.jpg",
 
     heroTituloHtml: 'Horarios disponibles y <span class="correccion">packs</span> de clases',
     heroLead: "Elige el horario que más te acomode y el pack de clases que se ajuste a tu ritmo de aprendizaje.",
@@ -137,7 +137,7 @@ window.CONTENIDO = {
   profesores: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "",
+    fotoHero: "fotos/laguna.jpg",
 
     heroTituloHtml: 'Los profesores detrás de cada <span class="correccion">clase</span>',
     heroLead: "Cinco profesores forman hoy la organización. Cada uno con su propia especialidad, pero con el mismo compromiso con el avance del estudiante.",
