@@ -28,13 +28,16 @@ window.CONTENIDO = {
     anioCopyright: "2026",
     ctaNavTexto: "Contacto", // botón del menú superior (lleva a la sección de contacto)
     // Foto de fondo de la banda morada del final de las páginas (vacío "" = solo color lavanda).
-    fotoBanda: "fotos/lirios.jpg",
+    fotoBanda: "fotos/lilium.jpg",
 
     // Datos de contacto (se usan en la página de Profesores)
     correo: "contacto@profesoreslilium.cl",
     instagramTexto: "@profesores_at.lilium",
     instagramUrl: "https://instagram.com/profesores_at.lilium",
-    facebookTexto: "Próximamente",
+    // WhatsApp: en whatsappUrl el número va con código de país y sin "+" ni espacios
+    // (Chile: 569 + 8 dígitos). Ej.: "https://wa.me/56912345678"
+    whatsappTexto: "+56 9 XXXX XXXX",
+    whatsappUrl: "https://wa.me/569XXXXXXXX",
   },
 
   // ------------------------------------------------------------
@@ -53,7 +56,7 @@ window.CONTENIDO = {
   inicio: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "fotos/portada.jpg",
+    fotoHero: "fotos/bosque.jpg",
 
     // heroTituloHtml puede llevar la etiqueta <span class="correccion">...</span>
     // para subrayar una palabra en rojo, como en el resto del sitio.
@@ -92,7 +95,7 @@ window.CONTENIDO = {
   horarios: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "fotos/portada.jpg",
+    fotoHero: "fotos/bosque2.jpg",
 
     heroTituloHtml: 'Horarios disponibles y <span class="correccion">packs</span> de clases',
     heroLead: "Elige el horario que más te acomode y el pack de clases que se ajuste a tu ritmo de aprendizaje.",
@@ -150,7 +153,7 @@ window.CONTENIDO = {
   profesores: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "fotos/portada.jpg",
+    fotoHero: "fotos/laguna.jpg",
 
     heroTituloHtml: 'Los profesores detrás de cada <span class="correccion">clase</span>',
     heroLead: "Cinco profesores forman hoy la organización. Cada uno con su propia especialidad, pero con el mismo compromiso con el avance del estudiante.",
@@ -172,5 +175,9 @@ window.CONTENIDO = {
 
     contactoTitulo: "Contacto",
     contactoTexto: "Escríbenos por el medio que prefieras y te respondemos a la brevedad.",
+
+    // Banda con foto del final de la página (igual que en Inicio y Horarios)
+    ctaTitulo: "¿Listo para agendar tu primera clase?",
+    ctaTexto: "Revisa los horarios disponibles y los packs de clases antes de decidir.",
   },
 };

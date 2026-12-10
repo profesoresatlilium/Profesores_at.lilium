@@ -4,29 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Zona docentes — Profesores_at.lilium</title>
+<title>Zona docente — Profesores_at.lilium</title>
 <link rel="stylesheet" href="style.css">
 <style>
-  /* Solo lo que esta página necesita además de style.css */
-  [hidden]{ display: none !important; }
-  .acceso{ max-width: 460px; margin: 0 auto; text-align: center; }
-  .acceso input{
-    width: 100%; padding: 14px 16px; margin: 8px 0 6px;
-    font: inherit; color: var(--tinta); background: var(--papel);
-    border: 1px solid var(--papel-linea); border-radius: 2px; text-align: center;
+  .docentes-puerta { max-width: 420px; margin: 0 auto; text-align: center; }
+  .docentes-puerta form { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+  .docentes-puerta input {
+    padding: 12px 14px; font-size: 1rem; border: 2px solid #d9cfe8;
+    border-radius: 8px; font-family: inherit;
   }
-  .acceso input:focus{ outline: none; border-color: var(--rojo-correccion); }
-  .acceso .boton{ width: 100%; margin-top: 10px; }
-  .aviso{ color: var(--tinta-suave); margin: 10px 0 18px; }
-  .aviso a{ color: var(--rojo-correccion); }
-  .error{ color: var(--rojo-correccion); min-height: 1.6em; margin: 0; font-size: .98rem; }
-  .barra{ display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-  .boton-borde{ border-color: var(--pizarron); color: var(--pizarron-2); background: transparent; }
-  .boton-borde:hover, .boton-borde.activo{ background: var(--pizarron); color: #fff; }
-  .marco-drive{
-    width: 100%; height: 70vh; min-height: 440px;
-    border: 1px solid var(--papel-linea); background: #fff;
+  .docentes-error { color: #c0392b; min-height: 1.4em; margin: 0; font-size: .95rem; }
+  .docentes-acciones { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin: 20px 0; }
+  .docentes-marco {
+    width: 100%; height: 600px; border: 2px solid #d9cfe8;
+    border-radius: 12px; background: #fff;
   }
+  .docentes-nota { font-size: .9rem; opacity: .75; text-align: center; margin-top: 12px; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -48,69 +42,49 @@
 
 <main>
 
-  <!-- ============ ACCESO ============ -->
-  <div id="gate">
-    <section class="hero hero-corto" data-foto="profesores.fotoHero">
-      <div class="contenedor">
-        <div class="hero-contenido">
-          <h1>Zona <span class="correccion">docentes</span></h1>
-          <p class="lead">Un espacio de uso exclusivo del equipo docente de Profesores_at.lilium.</p>
-        </div>
+  <section class="hero hero-corto">
+    <div class="contenedor">
+      <div class="hero-contenido">
+        <h1>Zona <span class="correccion">docente</span></h1>
+        <p class="lead">Material de enseñanza para los profesores de la organización.</p>
       </div>
-    </section>
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="tarjeta acceso reveal">
-          <span class="etiqueta">Zona exclusiva</span>
-          <h3>Solo para el equipo docente</h3>
-          <p class="aviso">Esta sección es de uso interno: aquí está el material de enseñanza que usamos y compartimos los profesores que formamos parte del equipo docente. Si eres alumno o apoderado, no necesitas entrar aquí; puedes ver nuestros <a href="horarios.html">horarios y precios</a> o <a href="profesores.html#contacto">escribirnos</a>.</p>
-          <input id="code" type="password" placeholder="Código del equipo docente" autocomplete="current-password" aria-label="Código del equipo docente">
-          <p id="error" class="error" role="alert"></p>
-          <button class="boton boton-primario" id="enter">Entrar</button>
-          <p class="aviso" style="margin-top:18px;font-size:.95rem">¿Eres parte del equipo y no tienes el código? Pídeselo a otro profesor.</p>
-        </div>
-      </div>
-    </section>
-  </div>
+    </div>
+  </section>
 
-  <!-- ============ CONTENIDO ============ -->
-  <div id="app" hidden>
-    <section class="hero hero-corto" data-foto="profesores.fotoHero">
-      <div class="contenedor">
-        <div class="hero-contenido">
-          <h1>Materiales de <span class="correccion">enseñanza</span></h1>
-          <p class="lead">Todo lo que hay en nuestra carpeta compartida de Google Drive, visible desde aquí.</p>
-        </div>
+  <!-- PUERTA: se ve hasta que se ingresa el código -->
+  <section class="seccion" id="puerta">
+    <div class="contenedor">
+      <div class="docentes-puerta">
+        <h2>Acceso para profesores</h2>
+        <p>Ingresa el código de la organización para ver el material.</p>
+        <form id="form-codigo" autocomplete="off">
+          <input type="password" id="codigo" placeholder="Código de acceso" aria-label="Código de acceso" required>
+          <button type="submit" class="boton boton-primario">Entrar</button>
+          <p class="docentes-error" id="error-codigo" role="alert"></p>
+        </form>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cabecera reveal">
-          <h2>Carpeta de materiales</h2>
-          <p>Lo que hay en nuestra carpeta compartida de Google Drive. Para agregar material, usa «Subir material».</p>
-        </div>
-        <div class="barra reveal">
-          <a class="boton boton-primario boton-chico" id="uploadBtn" target="_blank" rel="noopener">Subir material</a>
-          <a class="boton boton-borde boton-chico" id="openBtn" target="_blank" rel="noopener">Abrir en Drive</a>
-          <button class="boton boton-borde boton-chico activo" id="gridBtn">Cuadrícula</button>
-          <button class="boton boton-borde boton-chico" id="listBtn">Lista</button>
-          <button class="boton boton-borde boton-chico" id="logout" style="margin-left:auto">Salir</button>
-        </div>
-        <iframe id="drive" class="marco-drive reveal" title="Carpeta de materiales en Google Drive"></iframe>
-        <p class="nota">Solo quienes tengan permiso de edición en la carpeta pueden subir archivos.</p>
+  <!-- CONTENIDO DOCENTE: oculto hasta ingresar el código -->
+  <section class="seccion" id="material" hidden>
+    <div class="contenedor">
+      <div class="cabecera">
+        <h2>Material de enseñanza</h2>
+        <p>Aquí ves los archivos que están en la carpeta de Google Drive de la organización.</p>
       </div>
-    </section>
 
-    <!-- BANDA FINAL (igual que en las otras páginas) -->
-    <section class="cta-banda" data-foto="sitio.fotoBanda">
-      <div class="contenedor reveal">
-        <h2>Enseñar mejor, juntos</h2>
-        <p>Este espacio es solo para el equipo. Si falta algún material, súbelo a la carpeta para que todos lo tengamos.</p>
-        <a href="index.html" class="boton boton-claro">Volver al sitio</a>
+      <div class="docentes-acciones">
+        <a class="boton boton-primario" id="btn-abrir" target="_blank" rel="noopener">Abrir carpeta en Drive</a>
+        <a class="boton boton-claro" id="btn-subir" target="_blank" rel="noopener">Subir material nuevo</a>
+        <button type="button" class="boton boton-claro" id="btn-salir">Salir</button>
       </div>
-    </section>
-  </div>
+
+      <iframe class="docentes-marco" id="marco-drive" title="Carpeta de material docente en Google Drive"></iframe>
+
+      <p class="docentes-nota">Para subir material, usa el botón «Subir material nuevo»: se abre la carpeta en Drive y ahí arrastras tus archivos.</p>
+    </div>
+  </section>
 
 </main>
 
@@ -120,6 +94,10 @@
       <span class="pie-marca" data-bind="sitio.nombre"></span>
       <ul class="pie-links" data-nav></ul>
     </div>
+    <div class="pie-contacto">
+      <a data-bind="sitio.instagramTexto" data-bind-href="sitio.instagramUrl" target="_blank" rel="noopener"></a>
+      <a data-bind="sitio.correo" data-mailto></a>
+    </div>
     <p class="pie-copy">© <span data-bind="sitio.anioCopyright"></span> <span data-bind="sitio.nombre"></span> — Organización de profesores de inglés.</p>
   </div>
 </footer>
@@ -127,56 +105,79 @@
 <script src="contenido.js"></script>
 <script src="render.js"></script>
 <script src="script.js"></script>
+
 <script>
-  // ---------- CONFIGURACIÓN ----------
-  const FOLDER_ID = "1zGUA03Va6cG6Wa4Xnh2udIfu-1ukZQoy";
-  // Hash SHA-256 del código. Código actual: lilium2026
-  const CODE_HASH = "2f54dedb4280a5ae60dca8d058fb542661e9c476fa5c415392bc82fe87c51c7a";
-  // -----------------------------------
+(function () {
+  // ============ CONFIGURACIÓN (lo único que hay que editar) ============
+  // ID de la carpeta de Google Drive (la parte final del link de la carpeta).
+  var DRIVE_FOLDER_ID = "1zGUA03Va6cG6Wa4Xnh2udIfu-1ukZQoy";
 
-  const $ = id => document.getElementById(id);
-  const folderUrl = "https://drive.google.com/drive/folders/" + FOLDER_ID;
+  // Huella (hash SHA-256) del código de acceso. NO es el código en sí.
+  // Código actual de ejemplo: lilium-docentes  → ¡cámbienlo!
+  var CODIGO_HASH = "b6b72cc685aba282c11183b89d1a79ece5cea7f3045922e2625785b9655a3cd8";
+  // =====================================================================
 
-  async function sha256(text) {
-    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-    return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+  var urlCarpeta = "https://drive.google.com/drive/folders/" + DRIVE_FOLDER_ID;
+  var urlEmbed = "https://drive.google.com/embeddedfolderview?id=" + DRIVE_FOLDER_ID + "#grid";
+
+  var puerta = document.getElementById("puerta");
+  var material = document.getElementById("material");
+  var form = document.getElementById("form-codigo");
+  var input = document.getElementById("codigo");
+  var error = document.getElementById("error-codigo");
+
+  function sha256(texto) {
+    var datos = new TextEncoder().encode(texto);
+    return crypto.subtle.digest("SHA-256", datos).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+        return b.toString(16).padStart(2, "0");
+      }).join("");
+    });
   }
 
-  function setView(mode) {
-    $("drive").src = "https://drive.google.com/embeddedfolderview?id=" + FOLDER_ID + "#" + mode;
-    $("gridBtn").classList.toggle("activo", mode === "grid");
-    $("listBtn").classList.toggle("activo", mode === "list");
+  function mostrarMaterial() {
+    puerta.hidden = true;
+    material.hidden = false;
+    document.getElementById("btn-abrir").href = urlCarpeta;
+    document.getElementById("btn-subir").href = urlCarpeta;
+    var marco = document.getElementById("marco-drive");
+    if (!marco.getAttribute("src")) marco.setAttribute("src", urlEmbed);
   }
 
-  function showApp() {
-    $("gate").hidden = true;
-    $("app").hidden = false;
-    $("uploadBtn").href = folderUrl;
-    $("openBtn").href = folderUrl;
-    setView("grid");
+  function ocultarMaterial() {
+    material.hidden = true;
+    puerta.hidden = false;
+    document.getElementById("marco-drive").removeAttribute("src");
+    input.value = "";
   }
 
-  async function tryEnter() {
-    const h = await sha256($("code").value.trim());
-    if (h === CODE_HASH) {
-      try { sessionStorage.setItem("lilium_docentes", "1"); } catch (e) {}
-      $("error").textContent = "";
-      showApp();
-    } else {
-      $("error").textContent = "Código incorrecto.";
+  try {
+    if (sessionStorage.getItem("docente_ok") === "1") mostrarMaterial();
+  } catch (e) {}
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    error.textContent = "";
+    if (!window.crypto || !crypto.subtle) {
+      error.textContent = "Tu navegador no permite verificar el código. Prueba con otro.";
+      return;
     }
-  }
-
-  $("enter").addEventListener("click", tryEnter);
-  $("code").addEventListener("keydown", e => { if (e.key === "Enter") tryEnter(); });
-  $("gridBtn").addEventListener("click", () => setView("grid"));
-  $("listBtn").addEventListener("click", () => setView("list"));
-  $("logout").addEventListener("click", () => {
-    try { sessionStorage.removeItem("lilium_docentes"); } catch (e) {}
-    location.reload();
+    sha256(input.value.trim()).then(function (hash) {
+      if (hash === CODIGO_HASH) {
+        try { sessionStorage.setItem("docente_ok", "1"); } catch (e) {}
+        mostrarMaterial();
+      } else {
+        error.textContent = "Código incorrecto. Inténtalo de nuevo.";
+        input.select();
+      }
+    });
   });
 
-  try { if (sessionStorage.getItem("lilium_docentes") === "1") showApp(); } catch (e) {}
+  document.getElementById("btn-salir").addEventListener("click", function () {
+    try { sessionStorage.removeItem("docente_ok"); } catch (e) {}
+    ocultarMaterial();
+  });
+})();
 </script>
 </body>
 </html>
