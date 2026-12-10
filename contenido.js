@@ -45,6 +45,7 @@ window.CONTENIDO = {
     { texto: "Inicio", href: "index.html" },
     { texto: "Horarios y precios", href: "horarios.html" },
     { texto: "Profesores", href: "profesores.html" },
+    { texto: "Docentes", href: "docentes.html" },
   ],
 
   // ------------------------------------------------------------

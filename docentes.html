@@ -17,6 +17,8 @@
   }
   .acceso input:focus{ outline: none; border-color: var(--rojo-correccion); }
   .acceso .boton{ width: 100%; margin-top: 10px; }
+  .aviso{ color: var(--tinta-suave); margin: 10px 0 18px; }
+  .aviso a{ color: var(--rojo-correccion); }
   .error{ color: var(--rojo-correccion); min-height: 1.6em; margin: 0; font-size: .98rem; }
   .barra{ display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
   .boton-borde{ border-color: var(--pizarron); color: var(--pizarron-2); background: transparent; }
@@ -52,18 +54,20 @@
       <div class="contenedor">
         <div class="hero-contenido">
           <h1>Zona <span class="correccion">docentes</span></h1>
-          <p class="lead">Un espacio solo para nosotros, con los materiales de enseñanza.</p>
+          <p class="lead">Un espacio de uso exclusivo del equipo docente de Profesores_at.lilium.</p>
         </div>
       </div>
     </section>
     <section class="seccion">
       <div class="contenedor">
         <div class="tarjeta acceso reveal">
-          <span class="etiqueta">Acceso</span>
-          <h3>Ingresa el código</h3>
-          <input id="code" type="password" placeholder="Código de acceso" autocomplete="current-password" aria-label="Código de acceso">
+          <span class="etiqueta">Zona exclusiva</span>
+          <h3>Solo para el equipo docente</h3>
+          <p class="aviso">Esta sección es de uso interno: aquí está el material de enseñanza que usamos y compartimos los profesores que formamos parte del equipo docente. Si eres alumno o apoderado, no necesitas entrar aquí; puedes ver nuestros <a href="horarios.html">horarios y precios</a> o <a href="profesores.html#contacto">escribirnos</a>.</p>
+          <input id="code" type="password" placeholder="Código del equipo docente" autocomplete="current-password" aria-label="Código del equipo docente">
           <p id="error" class="error" role="alert"></p>
           <button class="boton boton-primario" id="enter">Entrar</button>
+          <p class="aviso" style="margin-top:18px;font-size:.95rem">¿Eres parte del equipo y no tienes el código? Pídeselo a otro profesor.</p>
         </div>
       </div>
     </section>
