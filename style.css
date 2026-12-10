@@ -301,6 +301,30 @@ h1, h2, h3{ font-weight: 400; line-height: 1.15; margin: 0; }
 .pack-precio{ font-size: 2rem; margin: 0 0 14px; }
 .pack-desc{ margin: 0; color: var(--tinta-suave); font-size: 1rem; }
 
+/* ---------- Preguntas frecuentes ---------- */
+.faq{ max-width: 820px; border-top: 1px solid var(--papel-linea); }
+.faq-item{ border-bottom: 1px solid var(--papel-linea); }
+.faq-item summary{
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+  padding: 22px 44px 22px 0;
+  font-size: 1.2rem;
+}
+.faq-item summary::-webkit-details-marker{ display: none; }
+.faq-item summary::after{
+  content: "+";
+  position: absolute;
+  right: 6px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.7rem;
+  line-height: 1;
+  color: var(--rojo-correccion);
+}
+.faq-item[open] summary::after{ content: "\2013"; }
+.faq-item summary:focus-visible{ outline: 2px solid var(--rojo-correccion); outline-offset: 2px; }
+.faq-item p{ margin: 0 0 24px; max-width: 62ch; color: var(--tinta-suave); }
+
 /* ---------- Profesores y contacto ---------- */
 .profes{ display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; }
 .profe{ border: 1px solid var(--papel-linea); background: var(--papel); }
@@ -354,6 +378,9 @@ h1, h2, h3{ font-weight: 400; line-height: 1.15; margin: 0; }
 .pie-links{ list-style: none; display: flex; gap: 26px; padding: 0; margin: 0; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; }
 .pie-links a{ text-decoration: none; color: rgba(255,255,255,.85); }
 .pie-links a:hover{ color: #fff; }
+.pie-contacto{ display: flex; gap: 28px; flex-wrap: wrap; padding: 22px 0 0; font-size: 1rem; }
+.pie-contacto a{ color: rgba(255,255,255,.92); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.4); }
+.pie-contacto a:hover{ color: #fff; border-bottom-color: #fff; }
 .pie-copy{ margin: 20px 0 0; font-size: .85rem; color: rgba(255,255,255,.8); }
 
 /* ---------- Aparición suave al hacer scroll ---------- */
@@ -390,4 +417,6 @@ h1, h2, h3{ font-weight: 400; line-height: 1.15; margin: 0; }
   .seccion{ padding: 68px 0; }
   .hero-contenido{ padding: 72px 0; }
   .hero-lirio{ opacity: .6; right: -8%; }
+  /* En celular el texto ocupa todo el ancho: capa pareja para que se lea sobre la foto */
+  .hero.con-foto::before{ background: rgba(34, 22, 46, .62); }
 }

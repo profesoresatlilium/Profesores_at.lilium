@@ -68,6 +68,17 @@
     </div>
   </section>
 
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="seccion" id="faq">
+    <div class="contenedor">
+      <div class="cabecera reveal">
+        <h2 data-bind="horarios.faqTitulo"></h2>
+        <p data-bind="horarios.faqTexto"></p>
+      </div>
+      <div class="faq reveal" id="faq-lista"></div>
+    </div>
+  </section>
+
   <!-- BANDA FINAL -->
   <section class="cta-banda" data-foto="sitio.fotoBanda">
     <div class="contenedor reveal">
@@ -84,6 +95,10 @@
     <div class="pie-grid">
       <span class="pie-marca" data-bind="sitio.nombre"></span>
       <ul class="pie-links" data-nav></ul>
+    </div>
+    <div class="pie-contacto">
+      <a data-bind="sitio.instagramTexto" data-bind-href="sitio.instagramUrl" target="_blank" rel="noopener"></a>
+      <a data-bind="sitio.correo" data-mailto></a>
     </div>
     <p class="pie-copy">© <span data-bind="sitio.anioCopyright"></span> <span data-bind="sitio.nombre"></span> — Organización de profesores de inglés.</p>
   </div>

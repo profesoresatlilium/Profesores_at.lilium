@@ -28,7 +28,7 @@ window.CONTENIDO = {
     anioCopyright: "2026",
     ctaNavTexto: "Contacto", // botón del menú superior (lleva a la sección de contacto)
     // Foto de fondo de la banda morada del final de las páginas (vacío "" = solo color lavanda).
-    fotoBanda: "fotos/lilium.jpg",
+    fotoBanda: "fotos/lirios.jpg",
 
     // Datos de contacto (se usan en la página de Profesores)
     correo: "contacto@profesoreslilium.cl",
@@ -45,7 +45,6 @@ window.CONTENIDO = {
     { texto: "Inicio", href: "index.html" },
     { texto: "Horarios y precios", href: "horarios.html" },
     { texto: "Profesores", href: "profesores.html" },
-    { texto: "Docentes", href: "docentes.html" },
   ],
 
   // ------------------------------------------------------------
@@ -54,7 +53,7 @@ window.CONTENIDO = {
   inicio: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "fotos/bosque.jpg",
+    fotoHero: "fotos/portada.jpg",
 
     // heroTituloHtml puede llevar la etiqueta <span class="correccion">...</span>
     // para subrayar una palabra en rojo, como en el resto del sitio.
@@ -93,7 +92,7 @@ window.CONTENIDO = {
   horarios: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "fotos/bosque2.jpg",
+    fotoHero: "fotos/portada.jpg",
 
     heroTituloHtml: 'Horarios disponibles y <span class="correccion">packs</span> de clases',
     heroLead: "Elige el horario que más te acomode y el pack de clases que se ajuste a tu ritmo de aprendizaje.",
@@ -128,6 +127,19 @@ window.CONTENIDO = {
     // Nota que aparece bajo los packs, para quienes quieran más horas de las que ofrecen los packs.
     packsNota: "¿Necesitas más horas de clases? Escríbenos — el precio se revisa según el caso.",
 
+    // Preguntas frecuentes (sección al final de "Horarios y precios").
+    // Para agregar o quitar una pregunta, copien o borren un bloque { ... }.
+    // Si borran todas, la sección se oculta sola.
+    faqTitulo: "Preguntas frecuentes",
+    faqTexto: "Sobre la modalidad, los niveles y cómo son nuestras clases.",
+    faq: [
+      { pregunta: "¿Las clases son online o presenciales?", respuesta: "Principalmente online. La modalidad depende de lo que necesite cada persona, así que si buscas otra opción, escríbenos y lo conversamos." },
+      { pregunta: "¿Cómo son las clases online?", respuesta: "Se realizan por Google Meet, así que solo necesitas un dispositivo con conexión a internet." },
+      { pregunta: "¿Para qué edades son las clases?", respuesta: "Para cualquier edad: niños, jóvenes y adultos." },
+      { pregunta: "¿Qué niveles de inglés enseñan?", respuesta: "Desde el nivel A1 hasta el C1, según el Marco Común Europeo de Referencia." },
+      { pregunta: "¿Preparan exámenes de inglés?", respuesta: "Sí, si lo necesitas podemos preparar exámenes. Cuéntanos qué examen es y para cuándo lo necesitas." },
+    ],
+
     ctaTitulo: "¿Tienes dudas sobre horarios o precios?",
     ctaTexto: "Escríbenos directamente y te ayudamos a elegir el pack y el profesor adecuado.",
   },
@@ -138,7 +150,7 @@ window.CONTENIDO = {
   profesores: {
     // Foto de fondo de la portada, ej. "fotos/portada.jpg" (suban la foto a una carpeta "fotos" del repositorio).
     // Si queda vacío ("") se muestra un fondo lavanda con el lirio.
-    fotoHero: "fotos/laguna.jpg",
+    fotoHero: "fotos/portada.jpg",
 
     heroTituloHtml: 'Los profesores detrás de cada <span class="correccion">clase</span>',
     heroLead: "Cinco profesores forman hoy la organización. Cada uno con su propia especialidad, pero con el mismo compromiso con el avance del estudiante.",
@@ -160,9 +172,5 @@ window.CONTENIDO = {
 
     contactoTitulo: "Contacto",
     contactoTexto: "Escríbenos por el medio que prefieras y te respondemos a la brevedad.",
-
-    // Banda con foto del final de la página (igual que en Inicio y Horarios)
-    ctaTitulo: "¿Listo para agendar tu primera clase?",
-    ctaTexto: "Revisa los horarios disponibles y los packs de clases antes de decidir.",
   },
 };

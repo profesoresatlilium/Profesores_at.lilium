@@ -89,15 +89,6 @@
     </div>
   </section>
 
-  <!-- BANDA FINAL -->
-  <section class="cta-banda" data-foto="sitio.fotoBanda">
-    <div class="contenedor reveal">
-      <h2 data-bind="profesores.ctaTitulo"></h2>
-      <p data-bind="profesores.ctaTexto"></p>
-      <a href="horarios.html" class="boton boton-claro">Ver horarios y precios</a>
-    </div>
-  </section>
-
 </main>
 
 <footer class="pie">
@@ -105,6 +96,10 @@
     <div class="pie-grid">
       <span class="pie-marca" data-bind="sitio.nombre"></span>
       <ul class="pie-links" data-nav></ul>
+    </div>
+    <div class="pie-contacto">
+      <a data-bind="sitio.instagramTexto" data-bind-href="sitio.instagramUrl" target="_blank" rel="noopener"></a>
+      <a data-bind="sitio.correo" data-mailto></a>
     </div>
     <p class="pie-copy">© <span data-bind="sitio.anioCopyright"></span> <span data-bind="sitio.nombre"></span> — Organización de profesores de inglés.</p>
   </div>

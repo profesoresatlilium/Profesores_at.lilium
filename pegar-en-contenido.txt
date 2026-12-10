@@ -1,0 +1,20 @@
+SOLO SI YA EDITARON contenido.js EN GITHUB (con datos reales) y NO quieren reemplazarlo:
+1. Abran contenido.js en GitHub y busquen la línea que empieza con  packsNota:
+2. Pegen el bloque de abajo justo DESPUÉS de esa línea (dentro de horarios: { ... }).
+3. Guarden con "Commit changes".
+Si NO han editado contenido.js, pueden subir el contenido.js completo y listo.
+
+----- BLOQUE A PEGAR -----
+
+    // Preguntas frecuentes (sección al final de "Horarios y precios").
+    // Para agregar o quitar una pregunta, copien o borren un bloque { ... }.
+    // Si borran todas, la sección se oculta sola.
+    faqTitulo: "Preguntas frecuentes",
+    faqTexto: "Sobre la modalidad, los niveles y cómo son nuestras clases.",
+    faq: [
+      { pregunta: "¿Las clases son online o presenciales?", respuesta: "Principalmente online. La modalidad depende de lo que necesite cada persona, así que si buscas otra opción, escríbenos y lo conversamos." },
+      { pregunta: "¿Cómo son las clases online?", respuesta: "Se realizan por Google Meet, así que solo necesitas un dispositivo con conexión a internet." },
+      { pregunta: "¿Para qué edades son las clases?", respuesta: "Para cualquier edad: niños, jóvenes y adultos." },
+      { pregunta: "¿Qué niveles de inglés enseñan?", respuesta: "Desde el nivel A1 hasta el C1, según el Marco Común Europeo de Referencia." },
+      { pregunta: "¿Preparan exámenes de inglés?", respuesta: "Sí, si lo necesitas podemos preparar exámenes. Cuéntanos qué examen es y para cuándo lo necesitas." },
+    ],

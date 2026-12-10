@@ -77,8 +77,8 @@
     if (valor !== undefined) el.setAttribute("href", valor);
   });
 
-  const linkCorreo = $("#link-correo");
-  if (linkCorreo) linkCorreo.href = "mailto:" + C.sitio.correo;
+  // Todos los links de correo (sección de contacto y footer) usan el mismo dato
+  $$("#link-correo, [data-mailto]").forEach((el) => { el.href = "mailto:" + C.sitio.correo; });
 
   // -------- 4. Navegación (header y footer, en las 3 páginas) --------
   const paginaActual = location.pathname.split("/").pop() || "index.html";
@@ -127,6 +127,23 @@
       tarjeta.appendChild(crear("p", { clase: "pack-precio", texto: "$ " + pack.precio }));
       tarjeta.appendChild(crear("p", { clase: "pack-desc", texto: pack.descripcion }));
       packsGrid.appendChild(tarjeta);
+    });
+  }
+
+  // Preguntas frecuentes (acordeón). Si no hay preguntas, se oculta la sección.
+  const faqLista = $("#faq-lista");
+  if (faqLista) {
+    const preguntas = C.horarios.faq || [];
+    if (!preguntas.length) {
+      const seccion = faqLista.closest("section");
+      if (seccion) seccion.style.display = "none";
+    }
+    preguntas.forEach((item, i) => {
+      const detalle = crear("details", { clase: "faq-item" });
+      if (i === 0) detalle.open = true;
+      detalle.appendChild(crear("summary", { texto: item.pregunta }));
+      detalle.appendChild(crear("p", { texto: item.respuesta }));
+      faqLista.appendChild(detalle);
     });
   }
 
