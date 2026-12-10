@@ -187,7 +187,7 @@ window.CONTENIDO = {
   // ------------------------------------------------------------
   docentes: {
     // Foto de fondo de la portada de la zona docente.
-    fotoHero: "fotos/bosque.jpg",
+    fotoHero: "fotos/bosque2.jpg",
 
     // Banda con foto del final de la página (usa la foto de sitio.fotoBanda).
     ctaTitulo: "¿Falta algún material?",
