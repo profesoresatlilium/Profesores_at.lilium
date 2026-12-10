@@ -181,4 +181,16 @@ window.CONTENIDO = {
     ctaTitulo: "¿Listo para agendar tu primera clase?",
     ctaTexto: "Revisa los horarios disponibles y los packs de clases antes de decidir.",
   },
+
+  // ------------------------------------------------------------
+  // ZONA DOCENTE (docentes.html)
+  // ------------------------------------------------------------
+  docentes: {
+    // Foto de fondo de la portada de la zona docente.
+    fotoHero: "fotos/bosque.jpg",
+
+    // Banda con foto del final de la página (usa la foto de sitio.fotoBanda).
+    ctaTitulo: "¿Falta algún material?",
+    ctaTexto: "Sube tus recursos a la carpeta de Drive para que todo el equipo pueda usarlos en sus clases.",
+  },
 };
